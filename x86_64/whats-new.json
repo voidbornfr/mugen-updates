@@ -1,0 +1,268 @@
+{
+  "releases": [
+    {
+      "id": "2026-12-27",
+      "version": "5.0",
+      "date": "2026-12-26",
+      "summary": "A new desktop, written by MUGEN from the first line: lighter, faster and yours to change.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "The desktop, Settings, Notepad and Activity are new. They look familiar, use much less memory, and almost everything in them can be changed.",
+            "A short tour shows what is new. You can open it again from Settings.",
+            "Jean is your new assistant. Say \"Hey Jean\" or press Super+C.",
+            "Music shows itself in the notch at the top. Point at it for a small player, click for a large one with lyrics.",
+            "Super+V holds what you copied, with pictures, and next to it emoji, GIFs and symbols.",
+            "Arc is MUGEN's own browser: fast, in your colours, with an ad blocker. It is now the default instead of Zen Browser, and it searches with Bing. Zen stays installed.",
+            "Win opens a small search box, Win+Space all apps. The Windows style has a Start menu, the macOS style shows all apps over the whole screen.",
+            "Super+Ctrl+V changes the wallpaper with a live preview. Any video can be the wallpaper, on the desktop and on the lock screen.",
+            "Super+Y changes the layout and Super+T how windows are arranged.",
+            "Every screenshot can be searched with Google Lens or shown to Jean.",
+            "Choose your own picture in Settings, Accounts, and one of eight looks for your app icons.",
+            "Search shows apps first, then your files. When neither has what you typed, it asks DuckDuckGo for suggestions from the web.",
+            "More shortcuts you know from Windows, such as Super+A, Super+N, Super+S, Super+Up and Super+Ctrl+arrows. Super+/ shows them all. The Store is now on Super+Ctrl+S.",
+            "Print takes a picture of an area, Super+Print of the whole screen, Alt+Print of the window."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "If you want the earlier desktop back, open the terminal and type: mugen-desk old. To return to the new one: mugen-desk new."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "A damaged USB stick now says so in plain words when it starts, instead of stopping with \"Kernel panic\"."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26.2",
+      "version": "5.0",
+      "date": "2026-12-26",
+      "summary": "Windows drives open again after a system update, and are safer to use.",
+      "sections": [
+        {
+          "kind": "fixed",
+          "items": [
+            "After a system update, Windows drives and other devices could stop opening until you restarted. They now keep working. This helps from the next system update on.",
+            "If a drive does not open, Files tells you why in plain words.",
+            "If Windows is only asleep or was not shut down completely, Files opens its drive for reading only, so your Windows files stay safe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26",
+      "version": "5.0",
+      "date": "2026-12-26",
+      "summary": "OBS shows your screen again on computers with two graphics chips.",
+      "sections": [
+        {
+          "kind": "fixed",
+          "items": [
+            "OBS could record only a black picture on computers with two graphics chips. It now starts on the chip that draws your screen. If OBS is open, close it and open it again after this update."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25.2",
+      "version": "5.0",
+      "date": "2026-12-25",
+      "summary": "The desktop no longer closes after you choose a video as wallpaper, and app icons in the Store look like the ones in your dock.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "App icons in the Store follow the look you chose for the dock: same shape, same colors, and they change together. If you chose Original in Settings under Icons, they stay as they are."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Choosing a video as wallpaper could fill the memory until the desktop closed. Its colors are now read from one small picture.",
+            "If the computer ever runs out of memory, the desktop comes back by itself within seconds. This works from the next time you sign in."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25",
+      "version": "5.0",
+      "date": "2026-12-25",
+      "summary": "Wallpaper colors follow every new wallpaper, terminal settings arrive in Settings, and voice typing is faster and more exact in 100 languages.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Terminal settings in Settings: app icon picture, opacity, blur, font, size, padding, cursor and wallpaper colors. The terminal follows each change at once.",
+            "Choose the voice typing key (Caps Lock, Right Ctrl, Right Alt, Right Shift, Scroll Lock, Insert, Pause, Menu, F9 to F12) and Hold or Press-once mode.",
+            "Mugen AI has a welcome page with Google sign-in, OpenCode for free, or your own API key. Its settings sit in clean cards.",
+            "The music widget and bar player show a slim progress bar, with a round play button and a cleaner cover."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Colors from the wallpaper change at once when you pick a new wallpaper. Before, the old colors stayed until Extract colors was pressed.",
+            "Terminal colors and settings follow theme changes.",
+            "Voice typing is faster and more exact: up to 8 threads, a shorter wait after the key, no repeated lines or noise text, and Cantonese is added.",
+            "Wi-Fi stays connected after drops and across adapters."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24.3",
+      "version": "5.0",
+      "date": "2026-12-24",
+      "summary": "New wallpapers, and files go to your phone with one click. Updates work again in Settings, and Mugen AI works with a Google plan.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "15 new wallpapers. They are in your Pictures folder, under Wallpapers. If you use an earlier one, you keep it.",
+            "Files sends pictures, videos and everything else to your phone: select them and click the phone button, or right-click and choose Send to phone.",
+            "Super+P opens the phone link. If you use these keys yourself, they stay yours."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Settings no longer takes the command for Ubuntu apps for MUGEN's own updates, and says in plain words when an update did not work.",
+            "Settings shows the MUGEN version that is really installed.",
+            "After an update the desktop restarts by itself, so that windows such as the one for your password open again. Your apps stay open.",
+            "Mugen AI answers with your Google plan. Before, every message ended with a line about the provider address.",
+            "Voice typing offers its more exact model for other languages after the first dictation, and shows how far the download is.",
+            "Settings is in the launcher only once."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24",
+      "version": "5.0",
+      "date": "2026-12-24",
+      "summary": "Restarting works again on computers with a newer NVIDIA card, clearer sound, glass widgets with lyrics, and voice typing in every language from the start.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Widgets are made of glass. Choose their look and how see-through they are, and let the music widget show lyrics that move with the song.",
+            "Voice typing understands about 100 languages without setting anything up.",
+            "What your phone sends opens in the notch, with the picture and buttons to open, show or copy it.",
+            "Mugen AI can use your own Google plan. Your ChatGPT or Claude plan opens in the browser.",
+            "A new, calmer lock screen. It comes at start on computers that sign in by themselves; you can switch it off in Settings.",
+            "Sound has a button that puts everything back to how it was.",
+            "The Store has about 2,000 Ubuntu apps, and commands such as apt install work in the terminal.",
+            "Windows games fetch Proton by themselves the first time. Steam gets it too.",
+            "Mac apps can be tried with a double click. Many do not run yet; then the Store looks for a Linux version.",
+            "The calendar shows the events of your Google or Nextcloud account.",
+            "24 new wallpapers in 4K, made for MUGEN. They are in your Pictures folder, under Wallpapers. If you use an older one, you keep it."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "Laptop speakers play at their full loudness and stay clean. Headphones get a gentler setting by themselves. The microphone is free of echo and noise, without setting anything.",
+            "The emoji panel stays open, so you can pick several. They go straight into your text, and what you copied stays.",
+            "MUGEN sets up the right graphics driver by itself. Games and heavy apps use the stronger graphics card.",
+            "Hiding a window is one button in the bar, the same for every app. Click the app in the dock to bring it back.",
+            "Voice typing writes Hindi and other languages with far fewer mistakes on strong computers.",
+            "A video wallpaper waits while windows cover it, and on battery."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Restarting and shutting down no longer hang on computers with a newer NVIDIA card.",
+            "After a start one password is enough. A second window no longer asks for it.",
+            "Android apps open in a window on computers with two graphics cards.",
+            "Wi-Fi connects with every adapter and no longer drops out every few minutes on computers with MediaTek chips.",
+            "Sound tells you when one side is louder than the other, and one click makes them equal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23",
+      "version": "5.0",
+      "date": "2026-12-23",
+      "summary": "Mail, accounts, a link to your phone, a new power menu, widgets, and a way back if an update goes wrong.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Mail: Gmail, Outlook, iCloud, Yahoo and any other provider in one inbox, with search, drafts and attachments. Pictures that would tell the sender you read a mail stay blocked until you allow them.",
+            "New mail shows up at once, and you can answer, archive or mark it as read right in the notification. The lock screen never shows the text.",
+            "Settings > Accounts: sign in once with Google, Microsoft, Nextcloud or a mail address, and choose what apps may use.",
+            "Settings > Phone: link an Android phone for notifications, messages, calls, files and the clipboard. An iPhone can share files; Apple does not allow the rest. It is off until you switch it on.",
+            "A new power menu with large buttons, a countdown you can cancel, and a warning when an app has unsaved work.",
+            "Voice typing in about 100 languages, and you can switch between them after a short pause. The speech model for it is only downloaded if you ask for it, under Settings > System > MUGEN OS.",
+            "Widgets for the desktop: clock, calendar, weather, music, batteries, notes, to-do, timer and more. Right-click the desktop to add one.",
+            "Sound: equaliser, bass, clarity, surround and a cleaner microphone.",
+            "Mugen AI has its own button in the Windows-style taskbar, at the bottom left. You can remove it like any other button.",
+            "Every MUGEN app has its own icon.",
+            "Back to the version before an update: open a terminal and type sudo mugen-go-back.",
+            "When the desktop keeps crashing, a recovery window offers clear choices.",
+            "When the free limit of the assistant is used up, you can go on with your own account or with a small model on this computer. It is only downloaded if you say yes.",
+            "This list of what is new, before and after every update."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "A window comes to the front by a click, not by the pointer passing over it. Settings > Devices & power turns the old way back on.",
+            "Hide, enlarge and close for every app: in the bar, and at the left of the Windows-style taskbar.",
+            "The notch is smaller. While music plays, point at it for a small player; the calendar is one click away.",
+            "Apps follow your colours and light or dark mode in more places. Your own theme files stay as they are.",
+            "Games start on the faster graphics card by themselves. You can choose per app.",
+            "Power modes are gentler, so the fans should ramp up less.",
+            "The start screen is a still logo without sound.",
+            "Voice typing understands quiet microphones better.",
+            "You can answer messages from any app that supports it right in its notification."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Installing apps from every source in the Store, also right after a new installation.",
+            "KDE apps stayed light in dark mode.",
+            "Chinese, Japanese and Korean text was shown as empty boxes.",
+            "The first and last word went missing in voice typing.",
+            "The setup window jumped and changed its size.",
+            "Text was hard to read on see-through windows when blur is off.",
+            "The Store showed long technical text when a download broke off. Now it is one sentence.",
+            "The screen could stay black when a graphics driver has no 3D, and when the desktop was closed by another program. Now it comes back by itself."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01",
+      "version": "5.0",
+      "date": "",
+      "summary": "One look from start to finish, a real installer, and apps from Windows, Android and Linux side by side.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Super+T chooses how windows are arranged: scrolling columns, automatic tiling or free windows like on a Windows PC.",
+            "Super+Y chooses the layout: Mugen, Windows-style or macOS-style. Your changes to each are kept.",
+            "New Store, Files, Reader and Viewer in the same glass as Settings.",
+            "Double-click an app file from Windows, Android, Ubuntu, Fedora or Arch and it installs.",
+            "A new installer that finds Windows and can sit beside it.",
+            "Setup asks what you do with your computer and suggests apps for it.",
+            "The assistant can change settings for you. It asks first and can undo.",
+            "33 wallpapers, live wallpapers, and a picture show when you are away.",
+            "Updates arrive in the Store, and the desktop comes back by itself after a problem."
+          ]
+        }
+      ]
+    }
+  ]
+}
