@@ -1,0 +1,777 @@
+{
+  "releases": [
+    {
+      "id": "2027-01-02.4",
+      "version": "5.0",
+      "date": "2027-01-02",
+      "summary": "Native WireGuard and OpenVPN in MUGEN OS and Arc, richer Arc right-click menus with Read aloud, extension removal, Jean 503 fixes and Google OAuth for Gemini.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Native WireGuard and OpenVPN VPN support across Quick Controls, the top bar, System Settings and Arc Browser, all synced together.",
+            "Richer right-click menus in Arc for links, images, videos, selected text and pages, including Open in new/background/private tab, Copy image address, Search selection, Print and offline Read aloud.",
+            "Google OAuth Desktop sign-in option for Gemini in Jean's settings alongside free Google AI Studio keys."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Uninstall any installed or unpacked Chrome extension right from Arc's toolbar Extensions menu or Settings.",
+            "Jean now retries automatically on temporary 502/503/504 errors and falls back to live free vision/text models on OpenRouter instead of failing immediately."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02.3",
+      "version": "5.0",
+      "date": "2027-01-02",
+      "summary": "Faster Windows and Android apps, lower idle memory use, Bluetooth auto-switch, Arc and desktop fixes.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Choose left or right window buttons in Settings, Desktop, with Windows order on the right.",
+            "Keep Num Lock on across restarts in Settings, Input.",
+            "Google is back as a selectable search engine in Arc, and Arc's side tab bar now has a collapse button."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Bluetooth headphones now become the audio output automatically when newly connected while respecting manual speaker switches.",
+            "Jean's close button works cleanly while she is listening.",
+            "Maximize exits fullscreen first instead of getting stuck.",
+            "Windows games and apps use shader caching, esync/fsync, quiet logs, threaded OpenGL and NVAPI on NVIDIA GPUs.",
+            "Android apps use hardware compositing, fewer background guests and faster idle shutdown.",
+            "Lower idle memory use with journald caps, memory sysctl tuning, MALLOC_ARENA_MAX=2 and shorter idle unload timers for AI and Android."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02.2",
+      "version": "5.0",
+      "date": "2027-01-02",
+      "summary": "Steam, shortcut, wallpaper, notification, fish shell and Arc download fixes.",
+      "sections": [
+        {
+          "kind": "fixed",
+          "items": [
+            "Launching Steam from its icon brings back a hidden window on Niri, and removing Steam's .deb cleans up ~/.steam while keeping your games and login.",
+            "Middle notifications stay below the top bar.",
+            "Shortcut capture warns about conflicts without closing and waits for key release so held keys don't trigger.",
+            "Switching to the fish shell runs fastfetch when opening a terminal.",
+            "Adding wallpapers in Super+W now uses your configured Pictures folder.",
+            "Live wallpapers wait for a frame before pausing, and Arc's download buttons stop flickering on progress updates."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02.1",
+      "version": "5.0",
+      "date": "2027-01-02",
+      "summary": "Jean wakes up and hears you much more reliably, including on quiet or noisy microphones.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "A popup now tells you when Gaming mode pauses “Hey Jean” for focus.",
+            "Settings, Jean shows when wake word is paused by Gaming mode."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Jean wakes reliably on quiet voices and noisy laptop microphones.",
+            "Clicking Jean or using her shortcut no longer gets stuck without audio.",
+            "Fewer dropped or misheard requests, and better recovery if speech recognition resets.",
+            "Gaming mode no longer stays stuck on after a reboot in the middle of a game."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01.1",
+      "version": "5.0",
+      "date": "2027-01-01",
+      "summary": "Most of what you reported is fixed, and many of your wishes are here.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Settings is new: a few simple groups, a first page with the most used, and a line about what everything is for.",
+            "Clock, Calendar and Weather: three new apps, with alarms, timers and reminders.",
+            "Fix problems in Settings finds what is wrong and repairs it with one press.",
+            "Apps that work in Settings: see which Windows apps, Android apps and games run.",
+            "Arc's start page shows your lists mixed or one by one, and only anime, manga or series if you like.",
+            "Continue opens the next episode on the website you last used, and shows official places too.",
+            "Switch the keyboard language from the bar or with Super+Space, as in Windows.",
+            "Jean answers for free with Nemotron after one sign-in.",
+            "Ask Jean for something else while she is still working.",
+            "A new widget, My day: your plans, daylight and new episodes on one dial.",
+            "Arc remembers the episode, film or chapter you are at, on any website. Turn on Watch lists in Arc's settings.",
+            "People: everybody gets a space of their own. Switch with Super+Shift+U or on the lock screen.",
+            "Game bar: press Super+G in a game for speed, recording, microphone and sound.",
+            "Record your screen with sound: Super+Shift+R. The time runs in the bar.",
+            "Plug in an Android phone and open its files in Files.",
+            "Overview of all windows on Hyprland: Super+Tab.",
+            "The taskbar can have its apps on the left and a search field.",
+            "One wallpaper across all your screens, and HDR with one switch.",
+            "See what takes the space: Settings, Drives.",
+            "Paste pictures into Requests with Ctrl+V.",
+            "Your AniList, MyAnimeList and Simkl profiles on Arc's start page, with AniList's notices."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Jean no longer shows up when nobody called her.",
+            "Signing in to a list in Arc opens the sign-in page right away.",
+            "Songs play in the YouTube you have open.",
+            "Voice typing repairs misheard names and words. Add your own in Settings, Mouse and keyboard.",
+            "The desktop no longer stops when you minimize windows quickly.",
+            "Keyboard languages are chosen by name, and they stay.",
+            "Bluetooth turns on even when something had locked it.",
+            "The keyboard no longer stops reaching your app.",
+            "The Store's search for updates always ends.",
+            "The clock stays right next to Windows. Turn it on in Settings, Time.",
+            "Jean stops and skips your music when you say so."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31.3",
+      "version": "5.0",
+      "date": "2026-12-31",
+      "summary": "Your face opens the first lock screen too, and MUGEN needs less memory.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "The terminal shows your graphics card.",
+            "New wallpapers appear like ink in water. You can choose another way in Settings, Look."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Face unlock on the first lock screen: MUGEN now asks you about it right after the start, until you answer.",
+            "The minimize button inside apps works on the Niri desktop, also in older apps such as those made for X11.",
+            "No more doubled window buttons in the bar. On Hyprland they stay for other apps, because only those can minimize there.",
+            "MUGEN and your apps need less memory, which helps older computers most.",
+            "BlueStacks and similar programs cannot run here. The Store now says so and shows you the way to Android apps."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31.2",
+      "version": "5.0",
+      "date": "2026-12-31",
+      "summary": "Many of your requests: smooth minimizing, fingerprint, drives, a screensaver, Material style, and all of Jean's voices.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Windows fly into the dock when you minimize them.",
+            "Fingerprint: teach your finger in Settings, Lock screen, and open the lock screen with it.",
+            "After a sudden shutdown MUGEN offers to open your apps again. In Settings, Startup apps.",
+            "Wallpapers change with an animation you choose: circle, ink, dissolve, slide and more. In Settings, Look.",
+            "Screensaver: your wallpapers, a clock or a living scene. In Settings, Power.",
+            "Material style: solid tones of your colour and round shapes instead of glass. In Settings, Fonts and style.",
+            "The search finds settings too, such as \"time zone\" or \"night light\".",
+            "Drives, a new page in Settings: see what is full, rename, erase or take out a USB drive safely.",
+            "Arc groups tabs by topic, sorts them, and can hide the tabs at the side until you point at them.",
+            "Scroll speed for the mouse and the touchpad. In Settings, Mouse and keyboard.",
+            "A small sign shows the keyboard language when it changes.",
+            "A new look for the bar: a frame around the whole screen.",
+            "HDR for screens that can do it, on the Hyprland desktop. In Settings, Screens.",
+            "Java apps and installers that end in .run open with a double-click.",
+            "The bar can hide until the pointer touches its edge. In Settings, Bar and dock.",
+            "Volume and brightness are shown on the screen when you press their keys.",
+            "Fixed address and DNS in Settings, Wi-Fi and network, without a terminal window.",
+            "Shortcuts can be changed on the Hyprland desktop too.",
+            "A switch for no mouse acceleration, and a speed of its own for the touchpad on both desktops."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Face unlock after a restart: a card offers it once, and the saved passwords of your apps open with it.",
+            "Search opens the first result with Enter, even when the mouse rests on another one.",
+            "All 15 voices of Jean speak clearly. Ten of them only made noise. Jean also reads German, Russian, Bengali and more.",
+            "Notifications are no longer squeezed or cut off.",
+            "Choosing an app in the dock no longer moves the pointer, and windows come to the front reliably on Hyprland.",
+            "Lists scroll smoothly everywhere, with the mouse and the touchpad.",
+            "Laptops stay cooler when nothing is running, in the balanced power mode.",
+            "Windows drives that were not shut down properly open for reading.",
+            "The bar and a hidden dock no longer leave a gap after the start.",
+            "Search and the Store react faster, and small windows keep their buttons.",
+            "Portuguese is complete."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31.1",
+      "version": "5.0",
+      "date": "2026-12-31",
+      "summary": "Sounds for everything, Jean remembers and hears better, touchpad gestures, and a lighter Arc.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Put the bar and the dock at the top, bottom, left or right. Everything else makes room. In Settings, Bar and dock.",
+            "Private tabs in Arc with Ctrl+Shift+N. Nothing of them is kept.",
+            "New looks for the bar and the dock: island, bubbles, notch, glass plate and more. Choose from small pictures in Settings, Bar and dock.",
+            "System sounds: start, lock, charger, Wi-Fi, Bluetooth, USB, notifications and more. Change each one, use your own file or turn it off in Settings, System sounds.",
+            "Jean remembers what you talked about, also after a restart. Settings, Jean has a switch and a button to forget everything.",
+            "Touchpad gestures: choose what swipes with three and four fingers do, in Settings, Mouse and keyboard.",
+            "Report problems and ideas in Requests: the team sees them there first.",
+            "Super+O minimizes the window you are in, whatever app it is. The menu of the dock has it too.",
+            "Face unlock right after the computer starts. Turn it on once in Settings, Lock screen."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "The microphone takes out fans and other noise far better, in calls and recordings.",
+            "\"Hey Jean\" works with noise around you, and needs far less memory while waiting.",
+            "Arc gives the memory of tabs in the background back much sooner.",
+            "Face unlock starts faster and looks again by itself.",
+            "The window buttons in the bar have the colours of your theme."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "The screen no longer gets black when you turn the brightness all the way down.",
+            "Jean hears you properly again, by name and with the button. A fault in the microphone had turned words into a hum.",
+            "Kekkai locks dangerous files away reliably, ends them if they are running, and no longer warns about a file you took back.",
+            "Calls in Arc that open in a window of their own can use the microphone and camera.",
+            "Windows apps that stopped at once get a second way to run. Older graphics chips are used instead of the processor.",
+            "Requests scrolls smoothly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30.1",
+      "version": "5.0",
+      "date": "2026-12-30",
+      "summary": "Phone Link for iPhone, a far lighter Arc, drivers and gaming in one place, and what you reported.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Jean works in your apps and on websites: ask, and she fills in, chooses and presses for you. She asks before sending, buying or deleting, and does a known request again without the internet AI.",
+            "Phone Link with an iPhone: messages, contacts and notifications over Bluetooth. The window shows you the steps.",
+            "The phone as mouse and keyboard. Allow it once in Phone Link.",
+            "Phone Link stays in the background, with a sign in the bar, and tells you about news from the phone.",
+            "Drivers: every graphics card, network and sound part of your computer, with one button to install what is missing. In the Store and in Settings.",
+            "Settings, Gaming: gaming mode, frame rate in the game, controllers and the game stores in one place.",
+            "Pause and stop downloads in Arc.",
+            "Requests: see what everybody wrote, new ones first.",
+            "Pictures in Requests: up to three for each.",
+            "Settings, Default apps: choose the app for every kind of file, and your terminal.",
+            "MUGEN View plays music too, with its cover and the next song of the folder.",
+            "Android apps start in about two seconds, each in a window of its own, without the big Android system behind them. The Store downloads what they need once, about 480 MB.",
+            "Android shooters: keys for Free Fire are ready with Super+Shift+K. The game itself is made for phone chips and does not start on every computer.",
+            "Open with, in the menu of every file.",
+            "Hibernation, in Settings, Power and lock.",
+            "Copy the text in a screenshot, with the button on its card.",
+            "Restart and shut down on the lock screen.",
+            "Change your own request after sending it.",
+            "Your own town for the weather, in Settings, Bar and dock.",
+            "Super+B opens the browser you chose."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "Arc needs about a third less memory, and far less after its pages rest.",
+            "Every menu in every app looks like those of the desktop.",
+            "Android gives its memory back five minutes after its last window closed.",
+            "Updates are quiet: small system parts are collected for a week, security for two days.",
+            "The dock lists every window of an app, so you can show or close exactly one.",
+            "The terminal has a title bar with buttons, and new windows come to the front.",
+            "Lyrics are in step with the song, and you can move them.",
+            "More room on small, sharp laptop screens."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "The panels for sound and battery in the bar, which showed only their title.",
+            "Alt+Tab in Hyprland, a black flash of the hidden dock, and a terminal frozen by Ctrl+S.",
+            "Signing in with an Apple account stopped after the e-mail address.",
+            "Steam closed without a word when its servers could not be reached. You are told now.",
+            "The typewriter font after a new installation, and boxes in place of Hindi letters.",
+            "Minimizing windows works again after the last system update.",
+            "A black screen when the graphics driver does not start. The desktop appears without it now.",
+            "Face unlock right after the start of the computer.",
+            "The question for the \"Default keyring\" at every start.",
+            "Recording a shortcut no longer carries it out."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29.1",
+      "version": "5.0",
+      "date": "2026-12-29",
+      "voice": "2026-12",
+      "summary": "A message for you, Phone Link, keys for Android games, face unlock, passkeys, and a lot repaired.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Phone Link is an app of its own now, Super+P: your conversations, calls with sound through the computer, notifications you can answer, files and the clipboard.",
+            "Keyboard and mouse for Android games: press Super+Shift+K in the game, put the keys on its buttons and play.",
+            "Super+M shows every shortcut, with a small desktop that acts out what each one does.",
+            "Emoji and GIFs, Super+. : a click puts them straight into the text, and the panel stays open for more.",
+            "The start has a sound: brush, drums and strings, in step with the drawing. Settings, Power and lock turns it off.",
+            "Face unlock: open the lock screen, locked apps and passkeys by looking at the camera. Set it up in Settings, Lock screen.",
+            "Kekkai, the barrier: one app that shows how safe your computer is, looks for viruses, and warns you when a harmful file arrives. It never blocks your files or commands.",
+            "A new start: a brush paints a world of ink, and its two mountains become the logo.",
+            "Passkeys: sign in to websites without a password, in every browser. The Passkeys app shows them all.",
+            "Right-click an app and choose Customise: its name, its picture, a second copy, hide it or lock it. Super+Ctrl+H shows hidden apps.",
+            "Requests: report a problem or wish for something, give others a thumbs up and reply. No account needed.",
+            "Drive: save files with one click and find them on every computer of yours. Only you can read them.",
+            "Bars of your own, on every side of the screen, with the widgets you like. The top bar and the dock can go.",
+            "Gaming mode: effects, pop-ups and everything in the background step back, and the game gets it all.",
+            "Settings, Windows: the space between windows, their edges, their line and how wide new ones are, for Niri and Hyprland.",
+            "Several screens: pull them to where they stand in Settings, Display, and click one to make it the main screen.",
+            "Music in large on the lock screen, with the cover moving behind it.",
+            "Apps from Fedora in the Store, and dnf in the terminal.",
+            "Jean has fifteen voices, works with any model you like, and can look at your screen when you ask.",
+            "17 new wallpapers.",
+            "Tabs in Files: Ctrl+T, or a middle click on a folder. Drop files on a tab to move them there."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "\"Hey Jean\" is heard with fans and voices around, and Jean works out what you meant when a word was misheard.",
+            "Arc has a new video player: one slim bar of glass in your colours. Where a website does not get along with it, its own player takes over by itself.",
+            "Developer tools in Arc: press F12, or choose Inspect in the menu of a page.",
+            "Settings, Startup apps: choose any app that should open when you sign in.",
+            "Jean understands many languages, answers in yours, and speaks Spanish, Portuguese, French, Italian and Hindi.",
+            "Arc can play protected videos, such as Netflix and HBO Max. It asks once and fetches a part from Google.",
+            "The Store shows what is installing, how far it is, and what comes next.",
+            "Arc can save downloads in any folder you choose.",
+            "Tabs in Arc: pull them where you want them, or right-click one to move, group or duplicate it.",
+            "Arc suggests while you type, remembers your searches, and has profiles and tabs on the side.",
+            "Websites added as apps can keep running in the background and start with the computer.",
+            "Settings, Display: resolution, frame rate and the best choice in one place.",
+            "Activity shows every graphics chip, how busy it is, its memory and heat, and which app uses it.",
+            "Hide a window with its button or the dock, and go through windows with Alt+Tab.",
+            "One frosted glass in your colours for every menu, list and question.",
+            "Super+L locks the computer. Super+Shift+B hides the bar and the dock."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Discord and other apps no longer freeze after they were minimized.",
+            "The first screen after a start looks like your lock screen: the same wallpaper, clock, font and blur.",
+            "The panels of Arc's developer tools no longer show through each other.",
+            "Widgets keep their place and shape when you change the layout or use a smaller screen.",
+            "Downloads in Arc keep their ending: songs no longer arrive as .mp, and very long names work.",
+            "The Store repairs Flathub by itself when its key is missing.",
+            "Streams on kick.com no longer stay black.",
+            "The film at the start is no longer cut off on fast computers.",
+            "Files shows what you used last, asks where to unpack, and Enter confirms its questions.",
+            "Updates go on by themselves when the internet drops for a moment.",
+            "Words no longer lie on top of each other in narrow windows.",
+            "The lock screen stays visible with a blurred wallpaper, and square icons have clean corners.",
+            "Steam's small windows can be moved, and games open on the main screen.",
+            "Settings, Wi-Fi and network: Reset starts every adapter again.",
+            "Razer mice and keyboards get their driver.",
+            "The NVIDIA driver is installed as soon as there is internet, so the fans stay quiet.",
+            "MUGEN has a start partition of its own, so Windows cannot remove it. The USB stick repairs a lost start.",
+            "Settings and Files show every drive, also locked and empty ones.",
+            "Bluetooth headphones keep their good sound while Jean listens.",
+            "The message about an update goes away once the update is installed.",
+            "Sound comes back by itself after a headset or microphone was unplugged. If it ever stays away: Settings, Sound, Fix the sound.",
+            "Sharing the screen works on older computers too."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27.6",
+      "version": "5.0",
+      "date": "2026-12-27",
+      "summary": "You can sign in to Google in Arc.",
+      "sections": [
+        {
+          "kind": "fixed",
+          "items": [
+            "Signing in to Google in Arc and in websites added as apps.",
+            "Adding your Google account in Settings, Accounts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27.5",
+      "version": "5.0",
+      "date": "2026-12-27",
+      "summary": "Signing in works better, search results are right, and the desktop is lighter.",
+      "sections": [
+        {
+          "kind": "fixed",
+          "items": [
+            "Signing in to websites in Arc: the sign-in window closes when it is done, and you are signed in.",
+            "Search results in the wrong language or about something else. Arc and the desktop now search with DuckDuckGo; you can choose another in Arc's settings."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "The desktop asks less of your graphics chip. Slow computers get fewer effects by themselves.",
+            "Settings, Fonts and style, Effects: choose Fewer for the most speed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27.4",
+      "version": "5.0",
+      "date": "2026-12-27",
+      "summary": "Your screen on the TV, MUGEN in six more languages, and a Jean who can do much more.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Share to TV: open the control panel, choose your TV, and it shows your screen with sound. A red sign in the bar stops it.",
+            "Hindi, Spanish, Portuguese, French, German and Arabic. Choose yours in Settings, Language. A machine wrote the texts, so tell us what sounds wrong.",
+            "A screen keyboard for the mouse or a finger, also on the lock and sign-in screens. Open it from the control panel.",
+            "Jean can do much more: \"open my downloads\", \"close this window\", \"install Krita\", \"set an alarm for 7 am\", \"search for cats on YouTube\", \"click on Details\".",
+            "Jean plays songs: say \"play\" and the name of a song, an artist or a mood.",
+            "Settings, AI: turn all AI off, or only the parts you do not want."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "The Store finds what you mean, such as \"edit videos\" or \"app like Photoshop\", and suggests similar apps.",
+            "Lyrics are found for more songs and light up word by word. The music player is tidier.",
+            "Right-click the desktop: everything you can add is now under Add.",
+            "Arc shows subtitles from videos inside other websites too."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27.3",
+      "version": "5.0",
+      "date": "2026-12-27",
+      "summary": "Everything on your desktop in its place: files, music, the terminal and a better video player.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Right-click the desktop to add an app, files or a folder, or simply drop them there.",
+            "Give Jean a name of your own in Settings, Jean. \"Hey\" and that name wakes her.",
+            "Uninstall an app from anywhere: right-click it on the desktop, in the dock, in the search or among all apps.",
+            "Settings, Terminal: your own picture, colours, font, glass and cursor.",
+            "Arc has a new video player with subtitles and speed.",
+            "Arc turns any website into an app with one click."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "Voice typing is now off. To use it, open Settings, Mouse and keyboard. It listens to the right Ctrl key, and you can choose another. \"Hey Jean\" stays as it is.",
+            "Jean understands your words better. She fetches a new speech model by herself once (500 MB) and hears as before until it is there.",
+            "All windows follow the corners you chose, with one fine line around them. Change it in Settings, Fonts and style.",
+            "Zen Browser no longer comes with new installations. If you have it, it stays, and you can now uninstall it.",
+            "Icons are sharp on big screens and at every display size.",
+            "MUGEN Sound and MUGEN Microphone are on for everyone, with clearer laptop speakers. Settings, Sound shows both.",
+            "The Store opens with its first page at once.",
+            "Songs without a cover get one, and titles are shorter."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Settings opens from the dock again.",
+            "Caps Lock switches to capital letters again.",
+            "After right-clicking the dock and pressing Escape, typing did nothing.",
+            "After going back to the version before the new desktop, some shortcuts did nothing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27",
+      "version": "5.0",
+      "date": "2026-12-26",
+      "summary": "A new desktop, written by MUGEN from the first line: lighter, faster and yours to change.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "The desktop, Settings, Notepad and Activity are new. They look familiar, use much less memory, and almost everything in them can be changed.",
+            "A short tour shows what is new. You can open it again from Settings.",
+            "Jean is your new assistant. Say \"Hey Jean\" or press Super+C.",
+            "Music shows itself in the notch at the top. Point at it for a small player, click for a large one with lyrics.",
+            "Super+V holds what you copied, with pictures, and next to it emoji, GIFs and symbols.",
+            "Arc is MUGEN's own browser: fast, in your colours, with an ad blocker. It is now the default instead of Zen Browser, and it searches with Bing. Zen stays installed.",
+            "Win opens a small search box, Win+Space all apps. The Windows style has a Start menu, the macOS style shows all apps over the whole screen.",
+            "Super+Ctrl+V changes the wallpaper with a live preview. Any video can be the wallpaper, on the desktop and on the lock screen.",
+            "Super+Y changes the layout and Super+T how windows are arranged.",
+            "Every screenshot can be searched with Google Lens or shown to Jean.",
+            "Choose your own picture in Settings, Accounts, and one of eight looks for your app icons.",
+            "Search shows apps first, then your files. When neither has what you typed, it asks DuckDuckGo for suggestions from the web.",
+            "More shortcuts you know from Windows, such as Super+A, Super+N, Super+S, Super+Up and Super+Ctrl+arrows. Super+/ shows them all. The Store is now on Super+Ctrl+S.",
+            "Print takes a picture of an area, Super+Print of the whole screen, Alt+Print of the window."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "If you want the earlier desktop back, open the terminal and type: mugen-desk old. To return to the new one: mugen-desk new."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "A damaged USB stick now says so in plain words when it starts, instead of stopping with \"Kernel panic\"."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26.2",
+      "version": "5.0",
+      "date": "2026-12-26",
+      "summary": "Windows drives open again after a system update, and are safer to use.",
+      "sections": [
+        {
+          "kind": "fixed",
+          "items": [
+            "After a system update, Windows drives and other devices could stop opening until you restarted. They now keep working. This helps from the next system update on.",
+            "If a drive does not open, Files tells you why in plain words.",
+            "If Windows is only asleep or was not shut down completely, Files opens its drive for reading only, so your Windows files stay safe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26",
+      "version": "5.0",
+      "date": "2026-12-26",
+      "summary": "OBS shows your screen again on computers with two graphics chips.",
+      "sections": [
+        {
+          "kind": "fixed",
+          "items": [
+            "OBS could record only a black picture on computers with two graphics chips. It now starts on the chip that draws your screen. If OBS is open, close it and open it again after this update."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25.2",
+      "version": "5.0",
+      "date": "2026-12-25",
+      "summary": "The desktop no longer closes after you choose a video as wallpaper, and app icons in the Store look like the ones in your dock.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "App icons in the Store follow the look you chose for the dock: same shape, same colors, and they change together. If you chose Original in Settings under Icons, they stay as they are."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Choosing a video as wallpaper could fill the memory until the desktop closed. Its colors are now read from one small picture.",
+            "If the computer ever runs out of memory, the desktop comes back by itself within seconds. This works from the next time you sign in."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25",
+      "version": "5.0",
+      "date": "2026-12-25",
+      "summary": "Wallpaper colors follow every new wallpaper, terminal settings arrive in Settings, and voice typing is faster and more exact in 100 languages.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Terminal settings in Settings: app icon picture, opacity, blur, font, size, padding, cursor and wallpaper colors. The terminal follows each change at once.",
+            "Choose the voice typing key (Caps Lock, Right Ctrl, Right Alt, Right Shift, Scroll Lock, Insert, Pause, Menu, F9 to F12) and Hold or Press-once mode.",
+            "Mugen AI has a welcome page with Google sign-in, OpenCode for free, or your own API key. Its settings sit in clean cards.",
+            "The music widget and bar player show a slim progress bar, with a round play button and a cleaner cover."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Colors from the wallpaper change at once when you pick a new wallpaper. Before, the old colors stayed until Extract colors was pressed.",
+            "Terminal colors and settings follow theme changes.",
+            "Voice typing is faster and more exact: up to 8 threads, a shorter wait after the key, no repeated lines or noise text, and Cantonese is added.",
+            "Wi-Fi stays connected after drops and across adapters."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24.3",
+      "version": "5.0",
+      "date": "2026-12-24",
+      "summary": "New wallpapers, and files go to your phone with one click. Updates work again in Settings, and Mugen AI works with a Google plan.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "15 new wallpapers. They are in your Pictures folder, under Wallpapers. If you use an earlier one, you keep it.",
+            "Files sends pictures, videos and everything else to your phone: select them and click the phone button, or right-click and choose Send to phone.",
+            "Super+P opens the phone link. If you use these keys yourself, they stay yours."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Settings no longer takes the command for Ubuntu apps for MUGEN's own updates, and says in plain words when an update did not work.",
+            "Settings shows the MUGEN version that is really installed.",
+            "After an update the desktop restarts by itself, so that windows such as the one for your password open again. Your apps stay open.",
+            "Mugen AI answers with your Google plan. Before, every message ended with a line about the provider address.",
+            "Voice typing offers its more exact model for other languages after the first dictation, and shows how far the download is.",
+            "Settings is in the launcher only once."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24",
+      "version": "5.0",
+      "date": "2026-12-24",
+      "summary": "Restarting works again on computers with a newer NVIDIA card, clearer sound, glass widgets with lyrics, and voice typing in every language from the start.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Widgets are made of glass. Choose their look and how see-through they are, and let the music widget show lyrics that move with the song.",
+            "Voice typing understands about 100 languages without setting anything up.",
+            "What your phone sends opens in the notch, with the picture and buttons to open, show or copy it.",
+            "Mugen AI can use your own Google plan. Your ChatGPT or Claude plan opens in the browser.",
+            "A new, calmer lock screen. It comes at start on computers that sign in by themselves; you can switch it off in Settings.",
+            "Sound has a button that puts everything back to how it was.",
+            "The Store has about 2,000 Ubuntu apps, and commands such as apt install work in the terminal.",
+            "Windows games fetch Proton by themselves the first time. Steam gets it too.",
+            "Mac apps can be tried with a double click. Many do not run yet; then the Store looks for a Linux version.",
+            "The calendar shows the events of your Google or Nextcloud account.",
+            "24 new wallpapers in 4K, made for MUGEN. They are in your Pictures folder, under Wallpapers. If you use an older one, you keep it."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "Laptop speakers play at their full loudness and stay clean. Headphones get a gentler setting by themselves. The microphone is free of echo and noise, without setting anything.",
+            "The emoji panel stays open, so you can pick several. They go straight into your text, and what you copied stays.",
+            "MUGEN sets up the right graphics driver by itself. Games and heavy apps use the stronger graphics card.",
+            "Hiding a window is one button in the bar, the same for every app. Click the app in the dock to bring it back.",
+            "Voice typing writes Hindi and other languages with far fewer mistakes on strong computers.",
+            "A video wallpaper waits while windows cover it, and on battery."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Restarting and shutting down no longer hang on computers with a newer NVIDIA card.",
+            "After a start one password is enough. A second window no longer asks for it.",
+            "Android apps open in a window on computers with two graphics cards.",
+            "Wi-Fi connects with every adapter and no longer drops out every few minutes on computers with MediaTek chips.",
+            "Sound tells you when one side is louder than the other, and one click makes them equal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23",
+      "version": "5.0",
+      "date": "2026-12-23",
+      "summary": "Mail, accounts, a link to your phone, a new power menu, widgets, and a way back if an update goes wrong.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Mail: Gmail, Outlook, iCloud, Yahoo and any other provider in one inbox, with search, drafts and attachments. Pictures that would tell the sender you read a mail stay blocked until you allow them.",
+            "New mail shows up at once, and you can answer, archive or mark it as read right in the notification. The lock screen never shows the text.",
+            "Settings > Accounts: sign in once with Google, Microsoft, Nextcloud or a mail address, and choose what apps may use.",
+            "Settings > Phone: link an Android phone for notifications, messages, calls, files and the clipboard. An iPhone can share files; Apple does not allow the rest. It is off until you switch it on.",
+            "A new power menu with large buttons, a countdown you can cancel, and a warning when an app has unsaved work.",
+            "Voice typing in about 100 languages, and you can switch between them after a short pause. The speech model for it is only downloaded if you ask for it, under Settings > System > MUGEN OS.",
+            "Widgets for the desktop: clock, calendar, weather, music, batteries, notes, to-do, timer and more. Right-click the desktop to add one.",
+            "Sound: equaliser, bass, clarity, surround and a cleaner microphone.",
+            "Mugen AI has its own button in the Windows-style taskbar, at the bottom left. You can remove it like any other button.",
+            "Every MUGEN app has its own icon.",
+            "Back to the version before an update: open a terminal and type sudo mugen-go-back.",
+            "When the desktop keeps crashing, a recovery window offers clear choices.",
+            "When the free limit of the assistant is used up, you can go on with your own account or with a small model on this computer. It is only downloaded if you say yes.",
+            "This list of what is new, before and after every update."
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            "A window comes to the front by a click, not by the pointer passing over it. Settings > Devices & power turns the old way back on.",
+            "Hide, enlarge and close for every app: in the bar, and at the left of the Windows-style taskbar.",
+            "The notch is smaller. While music plays, point at it for a small player; the calendar is one click away.",
+            "Apps follow your colours and light or dark mode in more places. Your own theme files stay as they are.",
+            "Games start on the faster graphics card by themselves. You can choose per app.",
+            "Power modes are gentler, so the fans should ramp up less.",
+            "The start screen is a still logo without sound.",
+            "Voice typing understands quiet microphones better.",
+            "You can answer messages from any app that supports it right in its notification."
+          ]
+        },
+        {
+          "kind": "fixed",
+          "items": [
+            "Installing apps from every source in the Store, also right after a new installation.",
+            "KDE apps stayed light in dark mode.",
+            "Chinese, Japanese and Korean text was shown as empty boxes.",
+            "The first and last word went missing in voice typing.",
+            "The setup window jumped and changed its size.",
+            "Text was hard to read on see-through windows when blur is off.",
+            "The Store showed long technical text when a download broke off. Now it is one sentence.",
+            "The screen could stay black when a graphics driver has no 3D, and when the desktop was closed by another program. Now it comes back by itself."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01",
+      "version": "5.0",
+      "date": "",
+      "summary": "One look from start to finish, a real installer, and apps from Windows, Android and Linux side by side.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            "Super+T chooses how windows are arranged: scrolling columns, automatic tiling or free windows like on a Windows PC.",
+            "Super+Y chooses the layout: Mugen, Windows-style or macOS-style. Your changes to each are kept.",
+            "New Store, Files, Reader and Viewer in the same glass as Settings.",
+            "Double-click an app file from Windows, Android, Ubuntu, Fedora or Arch and it installs.",
+            "A new installer that finds Windows and can sit beside it.",
+            "Setup asks what you do with your computer and suggests apps for it.",
+            "The assistant can change settings for you. It asks first and can undo.",
+            "33 wallpapers, live wallpapers, and a picture show when you are away.",
+            "Updates arrive in the Store, and the desktop comes back by itself after a problem."
+          ]
+        }
+      ]
+    }
+  ]
+}
